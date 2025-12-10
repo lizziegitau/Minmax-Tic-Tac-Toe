@@ -1,0 +1,119 @@
+body { 
+    font-family: 'Poppins', sans-serif;
+    background: #b8baf0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    color: #2f2f55;
+    margin: 0 0 20px 0;
+}
+
+h1 { 
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    color: #2f2f55;
+    text-shadow: 1px 1px 0 #ffffff;
+}
+
+#status { 
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    background: #ffffff40;
+    padding: 8px 16px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  background: #ffffff40;
+  padding: 10px 20px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.scoreboard div {
+  color: #2f2f55;
+}
+
+.scoreboard span {
+  font-weight: bold;
+  color: #41417c;
+}
+
+.board { 
+    display: grid;
+    grid-template-columns: repeat(3, 120px);
+    grid-gap: 14px;
+    padding: 16px;
+    background: #a4a6eb;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); 
+}
+
+.cell { 
+    width: 120px;
+    height: 120px;
+    background: #2f2f55;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.2rem;
+    font-weight: bold;
+    color: #b8baf0;
+    cursor: pointer;
+    box-shadow: inset 0 4px 10px rgba(255, 255, 255, 0.2),
+                inset 0 -4px 10px rgba(0, 0, 0, 0.3);
+    transition: all 0.2s ease;
+}
+
+.cell:hover {
+  transform: translateY(-4px);
+  background: #41417c;
+}
+
+.cell.X {
+  color: #7df0d8;
+  text-shadow: 0 0 10px #7df0d8;
+}
+
+.cell.O {
+  color: #f49ac1;
+  text-shadow: 0 0 10px #f49ac1;
+}
+
+.cell.disabled { 
+    pointer-events:none; 
+    opacity:0.8; 
+}
+
+.controls { 
+    margin-top: 20px;
+}
+
+button {
+  background: #2f2f55;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 0 6px;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #41417c;
+}
